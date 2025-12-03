@@ -1,0 +1,12 @@
+{
+    "name": "todo-list-app",
+    "version": "1.0.0",
+    "description": "A simple todo list application",
+    "main": "todo.js",
+    "scripts": {
+        "test": "echo \"No tests specified\""
+    },
+    "keywords": ["todo", "list", "javascript"],
+    "author": "Developer",
+    "license": "MIT"
+}
